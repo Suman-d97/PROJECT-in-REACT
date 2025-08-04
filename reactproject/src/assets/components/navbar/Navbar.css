@@ -1,0 +1,24 @@
+.navbar {
+  background-color: rgb(6, 20, 75);
+}
+
+.navitems {
+  margin-inline-start: auto;
+  font-weight: 400;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.navlink {
+  color: #ffff;
+  transition: color 0.5s ease;
+}
+.navlink:hover {
+  color: rgb(255, 229, 57);
+}
+#dropdown {
+  color: #ffff;
+  transition: color 0.5s ease;
+}
+#dropdown:hover {
+  color: rgb(255, 229, 57);
+}

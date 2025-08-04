@@ -1,0 +1,10 @@
+#footercol {
+  padding: 10px;
+}
+.footerlink {
+  justify-content: center;
+  align-items: center;
+  font-weight: 400;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}

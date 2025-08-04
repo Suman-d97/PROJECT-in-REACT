@@ -1,0 +1,22 @@
+.projectimg {
+  box-shadow: none;
+  border: none;
+  padding-top: 8px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.projectimg:hover {
+  transform: scale(1.05);
+}
+.price {
+  text-align: center;
+  background-color: rgb(91, 89, 89);
+  color: #fff;
+  padding: 8px;
+  transition: transform 0.3s ease;
+}
+.price:hover {
+  background-color: rgb(86, 148, 228);
+  color: #000;
+}

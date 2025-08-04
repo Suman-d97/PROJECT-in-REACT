@@ -1,0 +1,18 @@
+.items {
+  background-color: rgb(6, 20, 75);
+  justify-content: center;
+  padding: 15px 0px;
+  align-items: center;
+}
+.group{
+    display: flex;
+    padding-top: 10px;
+    gap: 0px 25px;
+    
+}
+.checkbox{
+    gap: 0px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

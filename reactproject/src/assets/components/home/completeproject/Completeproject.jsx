@@ -11,7 +11,7 @@ import pic5 from "../../../../../public/completeproject/pic5.jpg";
 import pic6 from "../../../../../public/completeproject/pic6.jpg";
 import pic7 from "../../../../../public/completeproject/pic7.jpg";
 import pic8 from "../../../../../public/completeproject/pic8.jpg";
-export const Completeproject = () => {
+const Completeproject = () => {
   const comProjectObj = [
     { id: 1, img: pic1, price: "$ 100" },
     { id: 2, img: pic2, price: "$ 100" },
@@ -42,3 +42,4 @@ export const Completeproject = () => {
     </>
   );
 };
+export default Completeproject;

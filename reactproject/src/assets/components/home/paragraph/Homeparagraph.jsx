@@ -1,6 +1,6 @@
 import "./Homeparagraph.css";
 
-export const Homeparagraph = () => {
+const Homeparagraph = () => {
   return (
     <>
       <div className="container">
@@ -22,3 +22,4 @@ export const Homeparagraph = () => {
     </>
   );
 };
+export default Homeparagraph;

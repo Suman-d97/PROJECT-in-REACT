@@ -1,7 +1,7 @@
 import "./Slider.css";
 import Carousel from "react-bootstrap/Carousel";
 
-export const HomeSlider = () => {
+const HomeSlider = () => {
   return (
     <>
       <Carousel data-bs-theme="dark">
@@ -30,3 +30,4 @@ export const HomeSlider = () => {
     </>
   );
 };
+export default HomeSlider;

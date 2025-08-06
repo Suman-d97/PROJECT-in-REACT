@@ -1,6 +1,6 @@
 import "./Section.css";
 import { Row, Col } from "react-bootstrap";
-export const Section = () => {
+const Section = () => {
   return (
     <>
       <Row className="sectionlink">
@@ -63,3 +63,4 @@ export const Section = () => {
     </>
   );
 };
+export default Section;

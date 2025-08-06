@@ -1,0 +1,42 @@
+
+
+.headText {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("/about/aboutimg.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  padding: 3rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.col1 {
+  color: #000;
+ 
+  gap: 10px;
+  text-align: start;
+}
+.secRow {
+    font-family: Arial, Helvetica, sans-serif;
+margin-top: 5rem;
+  margin-left: 20rem;
+  gap: 10px;
+}
+.col1 h2 {
+  margin-top: 10px;
+}
+.col2 img {
+    margin-top: 3.8rem;
+  width: 25rem;
+}
+.col3{
+    margin-top: 10px;
+     margin-right: 20rem;
+}
+.col4{
+    font-family: Arial, Helvetica, sans-serif;
+      margin-top: 5rem;
+  margin-left: 20rem;
+  margin-right: 20rem;
+  gap: 15px;
+
+}

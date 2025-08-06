@@ -4,7 +4,7 @@ import Form from "react-bootstrap/Form";
 import InputGroup from "react-bootstrap/InputGroup";
 import Row from "react-bootstrap/Row";
 import "./Homeform.css";
-export const Homeform = () => {
+const Homeform = () => {
   return (
     <>
       <Form>
@@ -57,3 +57,4 @@ export const Homeform = () => {
     </>
   );
 };
+export default Homeform;

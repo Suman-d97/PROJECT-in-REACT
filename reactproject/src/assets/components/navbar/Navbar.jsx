@@ -4,7 +4,7 @@ import Navbar from "react-bootstrap/Navbar";
 import NavDropdown from "react-bootstrap/NavDropdown";
 import "./Navbar.css";
 
-export const NavbarCode = () => {
+const NavbarCode = () => {
   return (
     <>
       <Navbar className="navbar">
@@ -51,3 +51,4 @@ export const NavbarCode = () => {
     </>
   );
 };
+export default NavbarCode;

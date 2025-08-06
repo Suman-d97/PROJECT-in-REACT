@@ -1,6 +1,6 @@
 import { Container, Row, Col } from "react-bootstrap";
 import "./Footer.css";
-export const Footercode = () => {
+const Footercode = () => {
   return (
     <>
       <footer className="text-white bg-primary">
@@ -38,3 +38,4 @@ export const Footercode = () => {
     </>
   );
 };
+export default Footercode;

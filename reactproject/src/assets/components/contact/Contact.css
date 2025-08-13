@@ -1,0 +1,8 @@
+.contactHead {
+  background: linear-gradient(rgba(41, 44, 81, 0.677), rgba(19, 30, 69, 0.808)),
+    url("/contact/contactImg.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  padding: 3rem;
+  font-family: Arial, Helvetica, sans-serif;
+}

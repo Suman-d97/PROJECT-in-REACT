@@ -3,20 +3,29 @@ import "./Projects.css";
 import Button from "react-bootstrap/Button";
 import { Row, Col } from "react-bootstrap";
 import Container from "react-bootstrap/Container";
-import Image from "react-bootstrap/Image";
-import proimg1 from "../../../../public/project/proimg1.jpg";
+
+import img1 from "../../../../public/project/img1.jpg";
+import img2 from "../../../../public/project/img2.jpg";
+import img3 from "../../../../public/project/img3.jpg";
+import img4 from "../../../../public/project/img4.jpg";
+import img5 from "../../../../public/project/img5.jpg";
+import img6 from "../../../../public/project/img6.jpg";
+import img7 from "../../../../public/project/img7.jpg";
+import img8 from "../../../../public/project/img8.jpg";
+import img9 from "../../../../public/project/img9.jpg";
+import ProjectPage from "./ProjectPage";
 
 const Projects = () => {
   const projectObj = [
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
-    { id: 1, img: proimg1 },
+    { id: 1, img: img1, price: "$1000" },
+    { id: 2, img: img2, price: "$2000" },
+    { id: 3, img: img3, price: "$1500" },
+    { id: 4, img: img4, price: "$1020" },
+    { id: 5, img: img5, price: "$1000" },
+    { id: 6, img: img6, price: "$5000" },
+    { id: 7, img: img7, price: "$1280" },
+    { id: 8, img: img8, price: "$2500" },
+    { id: 9, img: img9, price: "$1400" },
   ];
   return (
     <>
@@ -31,16 +40,16 @@ const Projects = () => {
           </h2>
           <div className="proBtn">
             <Button variant="warning">All</Button>
-            <Button variant="warning">Villas</Button>
-            <Button variant="warning">Shopping Mall</Button>
-            <Button variant="warning">Town Ship</Button>
+            <Button variant="warning" style={{background:"rgba(3, 9, 33, 1)", color:"white", border:"none"}}>Villas</Button>
+            <Button variant="warning" style={{background:"rgba(3, 9, 33, 1)", color:"white", border:"none"}}>Shopping Mall</Button>
+            <Button variant="warning" style={{background:"rgba(3, 9, 33, 1)", color:"white", border:"none"}}>Town Ship</Button>
           </div>
           <Container>
-            <Row className="proImgList">
+            <Row>
               {projectObj.map((value) => {
                 return (
-                  <Col xs={6} md={4} key={value.id}>
-                    <Image src={value.img} thumbnail />
+                  <Col xs={5} md={4} key={value.id}>
+                    <ProjectPage item={value} />
                   </Col>
                 );
               })}

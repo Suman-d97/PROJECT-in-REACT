@@ -25,6 +25,30 @@
 .proBtn button:last-child {
   margin-right: 0;
 }
-.proImgList{
-    margin: 25px 12rem 15px;
+
+.ProjectImages{
+margin: 25px 1rem 15px;
+}
+.ProjectImages .hover-image {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.ProjectImages .hover-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(14, 13, 13, 0.3);
+}
+.projectPrice {
+  background-color: rgb(9, 20, 54);
+  padding: 10px;
+  cursor: pointer;
+  color: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.projectPrice:hover{
+   transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(26, 30, 61, 0.577);
+  background-color: rgb(200, 197, 14);
+  color: #000;
 }

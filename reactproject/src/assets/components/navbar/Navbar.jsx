@@ -6,12 +6,16 @@ import { Link, useNavigate } from "react-router-dom";
 import "./Navbar.css";
 
 const NavbarCode = () => {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <Navbar className="navbar">
         <Container className="container">
-          <Navbar.Brand href="#home" className="navlogo" onClick={() =>navigate("/")}>
+          <Navbar.Brand
+            href="#home"
+            className="navlogo"
+            onClick={() => navigate("/")}
+          >
             <img
               src="../../../../public/images/navlogo.png"
               alt="../../../../public/images/navlogo.png"
@@ -19,35 +23,44 @@ const NavbarCode = () => {
           </Navbar.Brand>
           <Navbar.Collapse className="navsection">
             <Nav className="navitems">
-              {/* <Link to="/home"> */}
               <Nav.Link as={Link} to="/" href="#home" className="text-warning">
                 HOME
               </Nav.Link>
-              {/* </Link> */}
-              {/* <Link to="/about"> */}
+
               <Nav.Link as={Link} to="/about" href="#about" className="navlink">
                 ABOUT
               </Nav.Link>
-              {/* </Link> */}
-              <Nav.Link as={Link} to="/service" href="#services" className="navlink">
-               SERVICES
+
+              <Nav.Link
+                as={Link}
+                to="/service"
+                href="#services"
+                className="navlink"
+              >
+                SERVICES
               </Nav.Link>
               <Nav.Link as={Link} to="/price" href="#price" className="navlink">
                 PRICE
               </Nav.Link>
-              <Nav.Link as={Link} to="/projects" href="#projects" className="navlink">
+              <Nav.Link
+                as={Link}
+                to="/projects"
+                href="#projects"
+                className="navlink"
+              >
                 PROJECTS
               </Nav.Link>
               <NavDropdown title="PAGES" id="dropdown">
                 <NavDropdown.Item href="#action/1">Action</NavDropdown.Item>
-                <NavDropdown.Item href="#action/2">
-                  Page 1
-                </NavDropdown.Item>
-                <NavDropdown.Item href="#action/3">
-                  Page 2
-                </NavDropdown.Item>
+                <NavDropdown.Item href="#action/2">Page 1</NavDropdown.Item>
+                <NavDropdown.Item href="#action/3">Page 2</NavDropdown.Item>
               </NavDropdown>
-              <Nav.Link as={Link} to="/contact" href="#contact" className="navlink">
+              <Nav.Link
+                as={Link}
+                to="/contact"
+                href="#contact"
+                className="navlink"
+              >
                 CONTACT
               </Nav.Link>
             </Nav>

@@ -5,9 +5,60 @@ import Card from "react-bootstrap/Card";
 
 import "../../../../public/price/priceImg.jpg";
 const Price = () => {
-    const priceObj=[
-        {id:1, head:'Basic'}
-    ]
+  const priceObj = [
+    {
+      id: 1,
+      header: "Basic",
+      body: [
+        "$29 Fee",
+        "08 Responsive",
+        "12 HTML5/CSS",
+        "15 Flex",
+        "10 Mobile App",
+        "Live Demo",
+      ],
+      button:"Signup"
+    },
+    {
+      id: 2,
+      header: "Standard",
+      body: [
+        "$29 Fee",
+        "08 Responsive",
+        "12 HTML5/CSS",
+        "15 Flex",
+        "10 Mobile App",
+        "Live Demo",
+      ],
+      button:"Signup"
+    },
+    {
+      id: 3,
+      header: "Advanced",
+      body: [
+        "$29 Fee",
+        "08 Responsive",
+        "12 HTML5/CSS",
+        "15 Flex",
+        "10 Mobile App",
+        "Live Demo",
+      ],
+      button:"Signup"
+    },
+    {
+      id: 4,
+      header: "Mighty",
+      body: [
+        "$29 Fee",
+        "08 Responsive",
+        "12 HTML5/CSS",
+        "15 Flex",
+        "10 Mobile App",
+        "Live Demo",
+      ],
+      button:"Signup"
+    },
+  ];
   return (
     <>
       <div className="priceSec">
@@ -44,52 +95,36 @@ const Price = () => {
               alteration in some form by injected humour.
             </p>
             <Row>
-              <Col style={{display:'flex'}} className="priceCol">
-                <Card style={{ width: '20rem'}}>
-                  <Card.Header>Featured</Card.Header>
-                  <Card.Body>
-                    <Card.Title>Special title treatment</Card.Title>
-                    <Card.Text>
-                      With supporting text below as a natural lead-in to
-                      additional content.
-                    </Card.Text>
-                    <Button variant="primary">Go somewhere</Button>
-                  </Card.Body>
-                </Card>
-                <Card style={{ width: '20rem' }}>
-                  <Card.Header>Featured</Card.Header>
-                  <Card.Body>
-                    <Card.Title>Special title treatment</Card.Title>
-                    <Card.Text>
-                      With supporting text below as a natural lead-in to
-                      additional content.
-                    </Card.Text>
-                    <Button variant="primary">Go somewhere</Button>
-                  </Card.Body>
-                </Card>
-                <Card style={{ width: '20rem' }}>
-                  <Card.Header>Featured</Card.Header>
-                  <Card.Body>
-                    <Card.Title>Special title treatment</Card.Title>
-                    <Card.Text>
-                      With supporting text below as a natural lead-in to
-                      additional content.
-                    </Card.Text>
-                    <Button variant="primary">Go somewhere</Button>
-                  </Card.Body>
-                </Card>
-                <Card style={{ width: '20rem' }}>
-                  <Card.Header>Featured</Card.Header>
-                  <Card.Body>
-                    <Card.Title>Special title treatment</Card.Title>
-                    <Card.Text>
-                      With supporting text below as a natural lead-in to
-                      additional content.
-                    </Card.Text>
-                    <Button variant="primary">Go somewhere</Button>
-                  </Card.Body>
-                </Card>
-              </Col>
+              {priceObj.map((value) => {
+                return (
+                  <Col style={{ display: "flex" }} className="priceCol">
+                    <Card style={{ width: "20rem", outline: "none" }} key={value.id}>
+                      <Card.Header
+                        style={{
+                          backgroundColor: "rgba(159, 159, 159, 0.9)",
+                          textAlign: "center",
+                          fontSize: "20px",
+                          color: "#000",
+                          fontWeight: "400",
+                        }}
+                      >
+                        {value.header}
+                      </Card.Header>
+                      <Card.Body>
+                        <div style={{ textAlign: "center" }}>
+                          {value.body.map((item,index) =>{
+                            return(
+                              <p key={index}>{item}</p>
+                            )
+                          })}
+                      
+                          <Button variant="primary">{value.button}</Button>
+                        </div>
+                      </Card.Body>
+                    </Card>
+                  </Col>
+                );
+              })}
             </Row>
           </div>
         </div>

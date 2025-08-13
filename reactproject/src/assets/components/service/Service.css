@@ -1,0 +1,17 @@
+.headImg {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../../../../public/service/serviceimg.webp") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  padding: 3rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.serviceRow{
+  margin: 2rem 20rem;
+}
+.serviceCol{
+  padding: 5px 0px 10px;
+}
+.text{
+   font-family: Arial, Helvetica, sans-serif;
+}

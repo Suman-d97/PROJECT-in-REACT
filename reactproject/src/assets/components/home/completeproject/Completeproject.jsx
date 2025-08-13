@@ -11,16 +11,57 @@ import pic5 from "../../../../../public/completeproject/pic5.jpg";
 import pic6 from "../../../../../public/completeproject/pic6.jpg";
 import pic7 from "../../../../../public/completeproject/pic7.jpg";
 import pic8 from "../../../../../public/completeproject/pic8.jpg";
+import ProjectPage from "./ProjectPage";
 const Completeproject = () => {
   const comProjectObj = [
-    { id: 1, img: pic1, price: "$ 100" },
-    { id: 2, img: pic2, price: "$ 100" },
-    { id: 3, img: pic3, price: "$ 100" },
-    { id: 4, img: pic4, price: "$ 100" },
-    { id: 5, img: pic5, price: "$ 100" },
-    { id: 6, img: pic6, price: "$ 100" },
-    { id: 7, img: pic7, price: "$ 100" },
-    { id: 8, img: pic8, price: "$ 100" },
+    {
+      id: 2,
+      img: pic2,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
+    {
+      id: 3,
+      img: pic3,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
+    {
+      id: 1,
+      img: pic1,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
+    {
+      id: 4,
+      img: pic4,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
+    {
+      id: 5,
+      img: pic5,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
+    {
+      id: 6,
+      img: pic6,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
+    {
+      id: 7,
+      img: pic7,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
+    {
+      id: 8,
+      img: pic8,
+      price: "$ 100",
+      desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, eum voluptatibus sapiente eius obcaecati tempore. Quos, culpa doloribus soluta iure laboriosam animi in cum libero molestias neque necessitatibus blanditiis eaque!",
+    },
   ];
   return (
     <>
@@ -30,10 +71,7 @@ const Completeproject = () => {
           {comProjectObj.map((value) => {
             return (
               <Col xs={3} md={3} key={value.id}>
-                <div className="projectimg">
-                  <Image src={value.img} thumbnail />
-                  <div className="price">{value.price}</div>
-                </div>
+                <ProjectPage item={value}/>
               </Col>
             );
           })}

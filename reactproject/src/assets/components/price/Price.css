@@ -1,0 +1,15 @@
+
+.priceHeadImg{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("/price/priceImg.jpg") no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+  padding: 3rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.piceList{
+    margin: 15px 12rem;
+}
+.priceCol{
+    gap: 3rem;
+}

@@ -13,7 +13,7 @@ const Contact = () => {
         <h2 className="contactHead">Contact Us</h2>
         <Row style={{ margin: "5px 12rem 2px", width: "100%" }}>
           <Col className="contactForm">
-            <h2 style={{ margin: "15px 0px 15px", fontSize: "25px" }}>
+            <h2 style={{ margin: "15px 0px 15px", fontSize: "25.5px" }}>
               Your Message
             </h2>
             <p>

@@ -1,0 +1,1 @@
+This is my React first project. In this Project I was using props and json in all card sections like Home, Project. Aslo using react router dom and this is fully functional. But it's not responsive design.  
